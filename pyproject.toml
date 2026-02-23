@@ -1,0 +1,30 @@
+[tool.poetry]
+name = "agent-ai-learning"
+version = "0.1.0"
+description = "Learning repo for agent AI"
+authors = ["rajesh <you@example.com>"]
+readme = "README.md"
+packages = [{ include = "lesson_01" }]
+license = "MIT"
+
+[tool.poetry.dependencies]
+python = "^3.13"
+fastapi = "^0.100.0"
+uvicorn = {extras = ["standard"], version = "^0.22.0"}
+python-dotenv = "^1.0.0"
+requests = "^2.31.0"
+openai = "^1.0.0"
+
+[tool.poetry.scripts]
+run-server = "lesson_01.app:run"
+
+[tool.poetry.group.dev]
+optional = true
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4"
+pytest-cov = "^4.1"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"

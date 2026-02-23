@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+env/
+
+# dotenv
+.env
+
+# IDEs
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
